@@ -24,3 +24,18 @@ export async function getSettingsFile() {
     return {};
   }
 }
+
+/**
+ * Save apikey to the setting file
+ */
+
+export async function saveApiKey(apiKey) {
+  const settingFilePath = path.join(CONFIG_DIR, "settings.json")
+
+  const settingsContent = await getSettingsFile()
+
+  await fs.writeFile(settingFilePath, JSON.stringify({
+    ...settingsContent,
+    apiKey
+  }))
+}

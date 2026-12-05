@@ -1,11 +1,8 @@
 #!/usr/bin/env node
-import "dotenv/config";
-import os from "os"
-import path from "path"
+import main from "./src/main.js";
 
 // upsertFiles => create file, update if exists
 // readFiles => read the content of FileSystem
 // deleteFiles => delete the specified files
 
-const homeDir = os.homedir()
-console.log(homeDir)
+main();
