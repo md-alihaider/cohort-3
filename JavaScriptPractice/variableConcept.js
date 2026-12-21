@@ -18,3 +18,19 @@
 // user.name = "Ahmed" //ALLOWED
 // console.log(user)
 // user = {} //NOT ALLOWED TypeError: Assignment to constant variable.
+
+
+
+
+
+// --------------------Scope---------------------
+// A block is anything inside { }, such as an if statement or a loop.
+// if (true) {
+//   var a = 10;
+//   let b = 15;
+//   const c = 20;
+// }
+
+// console.log(a) // 10 as var is not block-scope
+// console.log(b) // ReferenceError: b is not defined both b and c are block scope we can't acces it outside the block
+// console.log(c) // ReferenceError: c is not defined
